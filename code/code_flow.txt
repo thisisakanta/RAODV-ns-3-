@@ -1,0 +1,24 @@
+1.manet-routing-compare.cc----
+
+	from command line different value of nWifis,,packetsPerSecond,nodeSpeed..(line --204-212)
+	change the m_nsinks (line--233)
+	change the rate   (line 271)
+	RaodvHelper add (line 333)
+	check the new protocolname (line 354--358)
+	Total simulation time has changed (line 402)
+	from the flowmon every data is calculated  (line 452 -- 502)
+
+2./raodv
+	every folder is copy with aodv and name format is changed. Again the raodv.protcol.cc is changed
+	
+	sendreply() ---is broadcasted
+	
+	SendReplyByIntermediateNode()---is broadcasted
+	
+	A new packet format is send from destination---- AODVTYPE_REV_RREQ
+	
+	RecvRaodv() has new packet type handling section.
+	
+	A new funtion similar to RecvReply of aodv but with broadcast named RecvReverseRequest() is added---(line 1320)
+
+	
